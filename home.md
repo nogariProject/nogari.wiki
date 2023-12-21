@@ -8,3 +8,4 @@
 # 참고할만한 사이트 및 블로그 
 - (예시) [Nogari Wiki](https://github.com/nogariProject/nogari/wiki) : 다양한 지식을 정리
 - [Git Flow 전략 [우아한 형제]](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiGlqfo2Z-DAxUfrlYBHew1Bu8QFnoECAgQAQ&url=https%3A%2F%2Ftechblog.woowahan.com%2F2553%2F&usg=AOvVaw1sX0mepjd1qS_9JefM3JDO&opi=89978449) : 깃 플로우 정리
+- [git 기본 및 명령어 정리](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-%EA%B9%83%ED%97%99-%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C-%EA%B4%80%EB%A6%AC-git-remote)
