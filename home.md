@@ -1,5 +1,16 @@
 # Nogari Wiki
 
+# Controller
+- "모든 개발자를 위한 HTTP 웹 기본 지식" - 인프런 추천 
+- [REST API + SPRING](https://www.baeldung.com/rest-with-spring-series) - REST API를 스프링에서 구현하는 방법에 대해 설명 (영문이라 구글 번역 필요)
+
+# Service
+- 트랜잭션 구현
+
+# DAO / Repository
+- MyBatis / JPA 구현
+
+
 - [Oralce Cloud 설정 및 DB Connection](https://github.com/nogariProject/nogari/wiki/ORACLE-CLOUD-%EC%84%A4%EC%A0%95-%EB%B0%8F-DB-Connection)
 - [다양한 애노태이션들](https://github.com/nogariProject/nogari/wiki/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%95%A0%EB%85%B8%ED%83%9C%EC%9D%B4%EC%85%98%EB%93%A4)
 - [스프링부트의 기본적인 dependencies](https://github.com/nogariProject/nogari/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8%EC%9D%98-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-dependencies)
@@ -7,5 +18,5 @@
 
 # 참고할만한 사이트 및 블로그 
 - (예시) [Nogari Wiki](https://github.com/nogariProject/nogari/wiki) : 다양한 지식을 정리
-- [Git Flow 전략 [우아한 형제]](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiGlqfo2Z-DAxUfrlYBHew1Bu8QFnoECAgQAQ&url=https%3A%2F%2Ftechblog.woowahan.com%2F2553%2F&usg=AOvVaw1sX0mepjd1qS_9JefM3JDO&opi=89978449) : 깃 플로우 정리
+- [Git Flow 전략 [우아한 형제]](https://www.google.com/u- rl?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiGlqfo2Z-DAxUfrlYBHew1Bu8QFnoECAgQAQ&url=https%3A%2F%2Ftechblog.woowahan.com%2F2553%2F&usg=AOvVaw1sX0mepjd1qS_9JefM3JDO&opi=89978449) : 깃 플로우 정리
 - [git 기본 및 명령어 정리](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-%EA%B9%83%ED%97%99-%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C-%EA%B4%80%EB%A6%AC-git-remote)
