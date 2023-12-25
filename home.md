@@ -1,7 +1,7 @@
 # Nogari Wiki
 
 # Controller
-- "모든 개발자를 위한 HTTP 웹 기본 지식" - 인프런 추천 
+- "모든 개발자를 위한 HTTP 웹 기본 지식" - HTTP 기초 지식 인프런 강의 추천 
 - [REST API + SPRING](https://www.baeldung.com/rest-with-spring-series) - REST API를 스프링에서 구현하는 방법에 대해 설명 (영문이라 구글 번역 필요)
 
 # Service
