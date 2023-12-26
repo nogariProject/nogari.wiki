@@ -1,5 +1,6 @@
 # SPRING BOOT
 - [스프링부트의 기본적인 dependencies](https://github.com/nogariProject/nogari/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8%EC%9D%98-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-dependencies)
+- [Dependency Injection, IoC](https://martinfowler.com/articles/injection.html)  - 친절하고 길게 설명해 놓은 블로그 글 (구글 번역 필요)
 
 # SPRING MVC
 ## Controller
@@ -19,7 +20,7 @@
 
 # GIT
 - [git 기본 및 명령어 정리](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-%EA%B9%83%ED%97%99-%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C-%EA%B4%80%EB%A6%AC-git-remote)
-- [Git Flow 전략 [우아한 형제]](https://www.google.com/u- rl?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiGlqfo2Z-DAxUfrlYBHew1Bu8QFnoECAgQAQ&url=https%3A%2F%2Ftechblog.woowahan.com%2F2553%2F&usg=AOvVaw1sX0mepjd1qS_9JefM3JDO&opi=89978449) : 깃 플로우 정리
+- [Git Flow 전략 [우아한 형제]](https://www.google.com/u-rl?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiGlqfo2Z-DAxUfrlYBHew1Bu8QFnoECAgQAQ&url=https%3A%2F%2Ftechblog.woowahan.com%2F2553%2F&usg=AOvVaw1sX0mepjd1qS_9JefM3JDO&opi=89978449) : 깃 플로우 정리
 
 # 참고할만한 사이트 및 블로그 
 - [Oralce Cloud 설정 및 DB Connection](https://github.com/nogariProject/nogari/wiki/ORACLE-CLOUD-%EC%84%A4%EC%A0%95-%EB%B0%8F-DB-Connection)
