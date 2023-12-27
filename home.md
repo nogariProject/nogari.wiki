@@ -13,14 +13,18 @@
 ## Service
 ### @Autowired VS private final DI 방식
 - [@Autowired와 private final의 차이](https://eboong.tistory.com/525)
-### 트랜잭션
-- 트랜잭션 구현
 
+# SPRING DATA
 ## DAO / Repository
 ### Datasource 빈 설정
 ### MyBatis / JPA 구현
 
-# GIT
+# SPRING AOP
+- 선언적 트랜잭션
+
+# SPRING SECURITY
+
+# GIT (VCS)
 - [git 기본 및 명령어 정리](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-%EA%B9%83%ED%97%99-%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C-%EA%B4%80%EB%A6%AC-git-remote)
 - [Git Flow 전략 [우아한 형제]](https://www.google.com/u-rl?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiGlqfo2Z-DAxUfrlYBHew1Bu8QFnoECAgQAQ&url=https%3A%2F%2Ftechblog.woowahan.com%2F2553%2F&usg=AOvVaw1sX0mepjd1qS_9JefM3JDO&opi=89978449) : 깃 플로우 정리
 
