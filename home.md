@@ -11,6 +11,8 @@
 - [REST API + SPRING](https://www.baeldung.com/rest-with-spring-series) - REST API를 스프링에서 구현하는 방법에 대해 설명 (구글 번역 필요)
 
 ## Service
+### @Autowired VS private final DI 방식
+- [@Autowired와 private final의 차이](https://eboong.tistory.com/525)
 ### 트랜잭션
 - 트랜잭션 구현
 
