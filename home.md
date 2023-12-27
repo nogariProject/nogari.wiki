@@ -3,7 +3,7 @@
 - [Dependency Injection, IoC](https://martinfowler.com/articles/injection.html)  - 제어의 역전, 의존주입이 궁금했다면 읽어보길 강추..!  (구글 번역 필요)
 
 # SPRING MVC
-### HTTP
+- ### HTTP
 - "모든 개발자를 위한 HTTP 웹 기본 지식" - HTTP 기초 지식 인프런 강의 추천 
 - [HTTP 관련 지식](https://github.com/nogariProject/nogari/wiki/HTTP-%EA%B4%80%EB%A0%A8-%EC%A7%80%EC%8B%9D)
 
