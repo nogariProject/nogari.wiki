@@ -1,5 +1,7 @@
 # SPRING BOOT
 - [스프링부트의 기본적인 dependencies](https://github.com/nogariProject/nogari/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8%EC%9D%98-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-dependencies)
+
+# SPRING FRAMEWORK CORE
 - [Dependency Injection, IoC](https://martinfowler.com/articles/injection.html)  - 제어의 역전, 의존주입이 궁금했다면 읽어보길 강추..!  (구글 번역 필요)
 
 # SPRING MVC
