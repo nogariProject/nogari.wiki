@@ -27,5 +27,6 @@
 - [다양한 애노태이션들](https://github.com/nogariProject/nogari/wiki/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%95%A0%EB%85%B8%ED%83%9C%EC%9D%B4%EC%85%98%EB%93%A4)
 - [POST MAN 간단한 사용법](https://python-programming-diary.tistory.com/175)
 - [Lombok 설정 Eclipse](https://daegwonkim.tistory.com/239)
+- [오라클 클라우드에서 Spring Boot 연결시 필요한 라이브러리 셋팅](https://velog.io/@zeesoo/Spring-BootOracle-Cloud-DB-%EC%97%B0%EA%B2%B0%EB%B0%A9%EB%B2%95)
 - (예시) [Nogari Wiki](https://github.com/nogariProject/nogari/wiki) : 다양한 지식을 정리
 
