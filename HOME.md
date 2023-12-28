@@ -11,6 +11,7 @@
 
 ## REST API
 - [REST API + SPRING](https://www.baeldung.com/rest-with-spring-series) - REST API를 스프링에서 구현하는 방법에 대해 설명 (구글 번역 필요)
+- [REST API 설계 방식  ](https://sanghaklee.tistory.com/57)
 
 ## Controller
 
