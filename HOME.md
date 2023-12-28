@@ -40,5 +40,6 @@
 - [Lombok 설정 Eclipse](https://daegwonkim.tistory.com/239)
 - [오라클 클라우드에서 Spring Boot 연결시 필요한 라이브러리 셋팅](https://velog.io/@zeesoo/Spring-BootOracle-Cloud-DB-%EC%97%B0%EA%B2%B0%EB%B0%A9%EB%B2%95)
 - [H2 DB  설정](https://kukim.tistory.com/105)
+- [LogBack 설정으로 SQL로그 정렬해서 셋팅하는법](https://copycoding.tistory.com/299)
 - (예시) [Nogari Wiki](https://github.com/nogariProject/nogari/wiki) : 다양한 지식을 정리
 
