@@ -43,5 +43,6 @@
 - [오라클 클라우드에서 Spring Boot 연결시 필요한 라이브러리 셋팅](https://velog.io/@zeesoo/Spring-BootOracle-Cloud-DB-%EC%97%B0%EA%B2%B0%EB%B0%A9%EB%B2%95)
 - [H2 DB  설정](https://kukim.tistory.com/105)
 - [LogBack 설정으로 SQL로그 정렬해서 셋팅하는법](https://copycoding.tistory.com/299)
+- [Spring Boot 2.7.3 Swagger](https://kkongchii.tistory.com/entry/Spring-Boot-Actuator-dependency%EC%99%80-Swagger-Starter-300-%EC%B6%A9%EB%8F%8C-%EC%97%90%EB%9F%AC) - 주옥같은 Actuator dependency과 Swagger의 충돌로 인해 안되는줄 모르고 오만가지 방법으로 스프링 부트 버전을 낮춰서 이것저것   오만가지의 삽질을 하던도중 이글을 보고 Swagger설정 완료 
 - (예시) [Nogari Wiki](https://github.com/nogariProject/nogari/wiki) : 다양한 지식을 정리
 
