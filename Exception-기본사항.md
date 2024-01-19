@@ -29,7 +29,7 @@
 ### 스프링이 예외를 처리하는 자세
 
 스프링은 비즈니스적인 의미가 있는 예외상황에서만 `checked exception` 을 사용하고, 그외의 모든 복구 불가능한 순수한 예외의 경우는 `unchecked exception (i.e. RuntimeException)` 으로 포장 전달한다고 가정합니다.
-<br/>
+<br/><br/>
 
 
 ### `Transaction Interceptor`의 예외 처리 방식
