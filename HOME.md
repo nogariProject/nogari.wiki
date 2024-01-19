@@ -50,5 +50,4 @@
 - [Spring Boot 2.7.3 Swagger](https://kkongchii.tistory.com/entry/Spring-Boot-Actuator-dependency%EC%99%80-Swagger-Starter-300-%EC%B6%A9%EB%8F%8C-%EC%97%90%EB%9F%AC) - 주옥같은 Actuator dependency과 Swagger의 충돌로 인해 안되는줄 모르고 오만가지 방법으로 스프링 부트 버전을 낮춰서 이것저것   오만가지의 삽질을 하던도중 이글을 보고 Swagger설정 완료 
 - [Exceptions Oracle 공식문서](https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html) 영문 구글 번역 필요함 (번역 잘되는듯?)
 - [Postman API 관련 읽어보면 좋은 글](https://www.postman.com/api-platform/api-authentication/) 인증 방법을 그림으로 알아보자! (그림만 보세요~ 번역 하거나!)
-- 패키지 구조 참고
-https://velog.io/@jsb100800/Spring-boot-directory-package
+- [패키지 구조 참고](https://velog.io/@jsb100800/Spring-boot-directory-package) 
