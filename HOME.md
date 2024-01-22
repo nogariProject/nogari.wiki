@@ -52,4 +52,4 @@
 - [Postman API 관련 읽어보면 좋은 글](https://www.postman.com/api-platform/api-authentication/) 인증 방법을 그림으로 알아보자! (그림만 보세요~ 번역 하거나!)
 - [패키지 구조 참고](https://velog.io/@jsb100800/Spring-boot-directory-package) 
 - [@RequestBody + DTO 에서 Setter를 사용하지 않고도 값이 들어올 수 있는 이유](https://jojoldu.tistory.com/407)
-- [Mybatis 설정 myBatis 널값허용](https://goodteacher.tistory.com/648) 
+- [Mybatis 설정 myBatis 널값허용설정](https://goodteacher.tistory.com/648) 
