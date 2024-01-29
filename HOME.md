@@ -54,6 +54,3 @@
 - [@RequestBody + DTO 에서 Setter를 사용하지 않고도 값이 들어올 수 있는 이유](https://jojoldu.tistory.com/407)
 - [Mybatis 설정 myBatis 널값허용설정](https://engineeringcode.tistory.com/321) 
 - Exception Sample 구현시 참고 사이트 [site](https://adjh54.tistory.com/79#4)
-
-# 메소드 명명 규칙
-- 메소드 명명 규칙
